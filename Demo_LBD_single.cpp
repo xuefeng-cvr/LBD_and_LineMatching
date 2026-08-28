@@ -17,6 +17,7 @@ int main(int argc, char **argv)
 		return ret;
 	}
     //load first image from file
-    image_process(argv[1],argv[2],argv[3],false);
+    string paramfilepath = (argc > 4) ? argv[4] : "";
+    image_process(argv[1], argv[2], argv[3], paramfilepath, false);
     return 0;
 }
